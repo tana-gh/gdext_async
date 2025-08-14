@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.1
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 =     "res://../rust/target/debug/libgdext_async.so"
+linux.release.x86_64 =   "res://../rust/target/release/libgdext_async.so"
+windows.debug.x86_64 =   "res://../rust/target/debug/gdext_async.dll"
+windows.release.x86_64 = "res://../rust/target/release/gdext_async.dll"
+macos.debug =            "res://../rust/target/debug/libgdext_async.dylib"
+macos.release =          "res://../rust/target/release/libgdext_async.dylib"
+macos.debug.arm64 =      "res://../rust/target/debug/libgdext_async.dylib"
+macos.release.arm64 =    "res://../rust/target/release/libgdext_async.dylib"

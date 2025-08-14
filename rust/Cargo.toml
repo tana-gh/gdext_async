@@ -1,0 +1,14 @@
+[package]
+name = "gdext_async"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+default = ["test"]
+test = []
+
+[dependencies]
+godot = { version = "0.3.4", features = ["api-4-4"] }
